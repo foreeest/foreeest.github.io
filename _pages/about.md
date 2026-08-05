@@ -32,15 +32,34 @@ Hi, I am Shenlin Cai from Guangzhou, China. I am interested in robotics.
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">Arxiv</div>
+      <div class="badge">ICRA</div>
       <img src='/images/eye_tracker.png' alt="sym" width="100%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
 
-[Stable Tracking of Eye Gaze Direction During Ophthalmic Surgery](https://arxiv.org/abs/2507.00635)
+[Stable Tracking of Eye Gaze Direction During Ophthalmic Surgery](https://ieeexplore.ieee.org/document/11128581)
 
 Tinghe Hong, **Shenlin Cai**, Boyang Li, Kai Huang\*
+</div>
+</div>
+</div>
+
+
+<div class="publications-section">
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">RTSS</div>
+      <img src='/images/wcet_multicore.png' alt="sym" width="100%">
+    </div>
+  </div>
+<div class='paper-box-text' markdown="1">
+
+[Tight Cache Contention Analysis for WCET Estimation on Multicore Systems](https://ieeexplore.ieee.org/abstract/document/11315115)
+
+Shuai Zhao, Jieyu Jiang, **Shenlin Cai**, Yaowei Liang, Chen Jie, Yinjie Fang, Wei Zhang, Guoquan Zhang, Yaoyao Gu, Xiang Xiao, Wei Qin, Ouyang Ouyang, Wanli Chang
+
 </div>
 </div>
 </div>
