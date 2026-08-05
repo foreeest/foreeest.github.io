@@ -33,7 +33,7 @@ Hi, I am Shenlin Cai from Guangzhou, China. I am interested in robotics.
   <div class='paper-box-image'>
     <div>
       <div class="badge">ICRA</div>
-      <img src='/images/eye_tracker.png' alt="sym" width="100%">
+      <img src='/images/eye_tracker2.png' alt="sym" width="100%">
     </div>
   </div>
 <div class='paper-box-text' markdown="1">
